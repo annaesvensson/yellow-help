@@ -10,7 +10,9 @@ Dokumentation av grunderna. Utvecklad av Anna Svensson.
 
 ## Hur man använder hjälpen
 
-Hjälpen finns på din webbplats som `http://website/help/`. Hjälpen visar dig hur man gör små webbsidor, wikier och bloggar. Här hittar du instruktioner om hur du kan anpassa din webbplats med hjälp av tillägg, systeminställningar, HTML och CSS. För utvecklare och designers finns information om vad som kan göras med API:et. Observera att denna version av hjälpen inte längre underhålls och informationen kan vara föråldrad.
+Hjälpen finns på din webbplats som `http://website/help/`. Hjälpen visar dig hur man gör små webbsidor, wikier och bloggar. Här hittar du instruktioner om hur du kan anpassa din webbplats med hjälp av tillägg, systeminställningar, HTML och CSS. För utvecklare och designers finns information om vad som kan göras med API:et. 
+
+Observera att denna version av hjälpen inte längre underhålls och informationen kan vara föråldrad. ⚠️
 
 ## Hur man förbättrar hjälpen
 

@@ -10,7 +10,9 @@ Documentation of the basics. Developed by Anna Svensson.
 
 ## How to use the help
 
-The help is available on your website as `http://website/help/`. The help shows you how to make small websites, wikis and blogs. Here you will find instructions on how to customise your website using extensions, system settings, HTML and CSS. For developers and designers there is information on what can be done with the API. Please note this version of the help is no longer maintained and the information may be outdated.
+The help is available on your website as `http://website/help/`. The help shows you how to make small websites, wikis and blogs. Here you will find instructions on how to customise your website using extensions, system settings, HTML and CSS. For developers and designers there is information on what can be done with the API. 
+
+Please note this version of the help is no longer maintained and the information may be outdated. ⚠️
 
 ## How to improve the help
 
