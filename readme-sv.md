@@ -1,6 +1,6 @@
 # Help 1.0.2
 
-Dokumentation av grunderna. Utvecklad av Anna Svensson.
+Dokumentation av grunderna. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 

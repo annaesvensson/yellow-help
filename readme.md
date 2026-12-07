@@ -1,6 +1,6 @@
 # Help 1.0.2
 
-Documentation of the basics. Developed by Anna Svensson.
+Documentation of the basics. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 

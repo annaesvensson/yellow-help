@@ -1,6 +1,6 @@
 # Help 1.0.2
 
-Dokumentation der Grundlagen. Entwickelt von Anna Svensson.
+Dokumentation der Grundlagen. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
