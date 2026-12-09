@@ -10,7 +10,7 @@ Dokumentation der Grundlagen. Erweiterung für Yellow. Entwickelt von Anna Svens
 
 ## Wie man die Hilfe benutzt
 
-Die Hilfe ist auf deiner Webseite vorhanden als `http://website/help/`. Die Hilfe zeigt dir wie man kleine Webseiten, Wikis und Blogs macht. Hier findest du Anleitungen wie du deine Webseite mithilfe von Erweiterungen, Systemeinstellungen, HTML und CSS anpassen kannst. Für Entwickler und Designer gibt es Informationen was man mit der API machen kann. 
+Die Hilfe ist auf deiner Webseite vorhanden als `http://website/help/`. Zuvor war sie auch auf der offiziellen Website vorhanden, die Ende 2026 geschlossen wurde. Die Hilfe zeigt dir wie man kleine Webseiten, Wikis und Blogs macht. Hier findest du Anleitungen wie du deine Webseite mithilfe von Erweiterungen, Systemeinstellungen, HTML und CSS anpassen kannst. Für Entwickler und Designer gibt es Informationen was man mit der API machen kann. 
 
 Bitte beachte, diese Version der Hilfe wird nicht mehr gepflegt und die Informationen sind möglicherweise veraltet. ⚠️
 

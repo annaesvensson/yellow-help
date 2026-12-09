@@ -10,7 +10,7 @@ Dokumentation av grunderna. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 ## Hur man använder hjälpen
 
-Hjälpen finns på din webbplats som `http://website/help/`. Hjälpen visar dig hur man gör små webbsidor, wikier och bloggar. Här hittar du instruktioner om hur du kan anpassa din webbplats med hjälp av tillägg, systeminställningar, HTML och CSS. För utvecklare och designers finns information om vad som kan göras med API:et. 
+Hjälpen finns på din webbplats som `http://website/help/`. Tidigare fanns den även tillgänglig på den officiella webbplatsen, som stängdes ner i slutet av 2026. Hjälpen visar dig hur man gör små webbsidor, wikier och bloggar. Här hittar du instruktioner om hur du kan anpassa din webbplats med hjälp av tillägg, systeminställningar, HTML och CSS. För utvecklare och designers finns information om vad som kan göras med API:et. 
 
 Observera att denna version av hjälpen inte längre underhålls och informationen kan vara föråldrad. ⚠️
 
