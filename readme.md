@@ -16,7 +16,7 @@ Please note this version of the help is no longer maintained and the information
 
 ## How to improve the help
 
-You can improve the help if something is wrong or missing. Install the help on your website, then you can make some changes and review the help from the perspective of the user. If you want to edit the help in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/help/`. If you want to edit the help on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content/9-help` folder. For experienced writers there's a [style guide](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-style-guide.md). Did you improve the help? Fork the repository `annaesvensson/yellow-help` and send a pull request to the developer.
+You can improve the help if something is wrong or missing. Install the help on your website, then you can make some changes and review the help from the perspective of the user. If you want to edit the help in a [web browser](https://github.com/annaesvensson/yellow-edit), you can do this on your website at `http://website/edit/help/`. If you want to edit the help on your [computer](https://github.com/annaesvensson/yellow-core), have a look inside your `content/9-help` folder. For experienced writers there's a [style guide](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-style-guide.md). Did you improve the help? Fork the relevant repository and send a pull request to the developer.
 
 ## How to improve documentation
 

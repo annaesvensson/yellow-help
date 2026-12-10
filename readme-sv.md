@@ -16,7 +16,7 @@ Observera att denna version av hjälpen inte längre underhålls och information
 
 ## Hur man förbättrar hjälpen
 
-Du kan förbättra hjälpen om något är fel eller saknas. Installera hjälpen på din webbplats, sedan kan du göra ändringar och granska hjälpen ur användarens perspektiv. Om du vill redigera hjälpen i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra detta på din webbplats på `http://website/edit/help/`. Om du vill redigera hjälpen på din [dator](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md), ta en titt på `content/9-help` mappen. För erfarna författare finns det en [stilguide](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-style-guide.md). Förbättrade du hjälpen? Gör en fork av repository `annaesvensson/yellow-help` och skicka en pull-request till utvecklaren.
+Du kan förbättra hjälpen om något är fel eller saknas. Installera hjälpen på din webbplats, sedan kan du göra ändringar och granska hjälpen ur användarens perspektiv. Om du vill redigera hjälpen i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-sv.md) kan du göra detta på din webbplats på `http://website/edit/help/`. Om du vill redigera hjälpen på din [dator](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md), ta en titt på `content/9-help` mappen. För erfarna författare finns det en [stilguide](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-style-guide.md). Förbättrade du hjälpen? Gör en fork av relevanta repository och skicka en pull-request till utvecklaren.
 
 ## Hur man förbättrar dokumentationen
 
